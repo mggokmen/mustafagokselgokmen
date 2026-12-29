@@ -30,7 +30,7 @@ services:
       retries: 10
 
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     environment:
       # Single-node KRaft: this one container is both broker and controller.
       KAFKA_NODE_ID: 1
